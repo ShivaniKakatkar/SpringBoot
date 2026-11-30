@@ -1,4 +1,4 @@
-package com.strikes.profileDemo.service;
+package com.profileDemo.service;
 
 public interface NotificationService {
 

@@ -1,4 +1,4 @@
-package com.strikes.profileDemo;
+package com.profileDemo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

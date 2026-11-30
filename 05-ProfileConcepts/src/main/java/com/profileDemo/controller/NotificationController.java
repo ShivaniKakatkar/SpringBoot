@@ -1,6 +1,6 @@
-package com.strikes.profileDemo.controller;
+package com.profileDemo.controller;
 
-import com.strikes.profileDemo.service.NotificationService;
+import com.profileDemo.service.NotificationService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

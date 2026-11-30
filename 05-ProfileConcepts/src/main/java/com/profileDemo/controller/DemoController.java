@@ -1,4 +1,4 @@
-package com.strikes.profileDemo.controller;
+package com.profileDemo.controller;
 
 import org.apache.coyote.Response;
 import org.springframework.beans.factory.annotation.Value;
