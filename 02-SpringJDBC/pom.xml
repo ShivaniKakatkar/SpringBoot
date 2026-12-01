@@ -9,7 +9,7 @@
   </parent>
 
   <groupId>com.springjdbc</groupId>
-  <artifactId>springjdbc</artifactId>
+  <artifactId>02-SpringJDBC</artifactId>
   <packaging>jar</packaging>
 
   <name>springjdbc</name>
