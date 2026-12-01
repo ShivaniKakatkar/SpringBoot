@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.springCRUD</groupId>
-    <artifactId>SpringCRUD</artifactId>
+    <artifactId>03-SpringBootCRUD</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>SpringCRUD</name>
     <description>SpringCRUD</description>
