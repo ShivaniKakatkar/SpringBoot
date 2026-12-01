@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.springcore</groupId>
-    <artifactId>SpringCore</artifactId>
+    <artifactId>01-SpringCore</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>SpringCore</name>

@@ -1,6 +1,6 @@
 # Spring Core
 
-This project contains my practice code for the core concepts of the Spring Framework. Each concept is in its own package under `src/main/java/com`, with matching XML configuration files in `src/main/resources`.
+This project contains my practice code for the core concepts of the Spring Framework. Each concept is com its own package under `src/main/java/com`, with matching XML configuration files com `src/main/resources`.
 
 ## Topics Covered
 
@@ -42,7 +42,7 @@ This project contains my practice code for the core concepts of the Spring Frame
    ```bash
    git clone https://github.com/ShivaniKakatkar/SpringBoot.git
    ```
-2. Open the `01-SpringCore` folder in IntelliJ IDEA.
+2. Open the `01-SpringCore` folder com IntelliJ IDEA.
 3. Let Maven load the dependencies.
 4. Open the `Test.java` file inside any package and run its `main` method.
 
