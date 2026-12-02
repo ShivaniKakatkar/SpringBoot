@@ -1,0 +1,16 @@
+package com.crudDtoDemo.repository;
+
+import com.crudDtoDemo.entity.Student;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface StudentRepository extends JpaRepository<Student, Long> {
+    Optional<Student> findByIdAndDeletedIsFalse(Long id);
+
+    List<Student> findByAndDeletedIsFalse();
+
+    boolean existsByEmail(String email);
+
+}
