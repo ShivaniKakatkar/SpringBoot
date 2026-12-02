@@ -1,4 +1,4 @@
-package com.profileDemo.controller;
+package com.strikes.profileDemo.controller;
 
 import com.profileDemo.service.NotificationService;
 import org.springframework.http.ResponseEntity;

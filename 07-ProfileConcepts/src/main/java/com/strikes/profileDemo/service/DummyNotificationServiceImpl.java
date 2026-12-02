@@ -1,4 +1,4 @@
-package com.profileDemo.service;
+package com.strikes.profileDemo.service;
 
 import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;

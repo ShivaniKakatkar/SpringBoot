@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.strikes</groupId>
-	<artifactId>07-ProfileConcepts</artifactId>
+	<artifactId>profileDemo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
