@@ -11,4 +11,9 @@ public class StudentService {
 //        throw new RuntimeException("Some error happened");
         return student;
     }
+
+    public String dummyMethod(String s){
+        System.out.println("dummyMethod called");
+        return s;
+    }
 }

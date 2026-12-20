@@ -18,7 +18,9 @@ public class GlobalExceptionHandler {
 
 
     @ExceptionHandler(ResourceNotFoundException.class)
-    public ResponseEntity<ExceptionResponseDto> HandleResourceNotFoundException(ResourceNotFoundException ex, HttpServletRequest request){
+    public ResponseEntity<ExceptionResponseDto> HandleResourceNotFoundException(
+            ResourceNotFoundException ex,
+            HttpServletRequest request){
 
         ExceptionResponseDto exceptionResponse = new ExceptionResponseDto(
                 LocalDateTime.now(),

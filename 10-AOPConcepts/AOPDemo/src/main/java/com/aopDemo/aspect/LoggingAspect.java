@@ -2,14 +2,19 @@ package com.aopDemo.aspect;
 
 import com.aopDemo.dto.Student;
 import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.*;
+import org.jspecify.annotations.NonNull;
 import org.springframework.stereotype.Component;
+
+import java.io.StringReader;
 
 @Component
 @Aspect
 public class LoggingAspect {
 
-//    @Before(value = "execution(" +
+//    @Before(
+//         value = "execution(" +
 //            "String com.aopDemo.service.StudentService.createStudent())")
 //    public void logBeforeMethod(JoinPoint joinPoint){
 //        Object[] arr = joinPoint.getArgs();
@@ -36,7 +41,8 @@ public class LoggingAspect {
 //    }
 
 
-//    @AfterThrowing(value = "execution(* com.aopDemo.service.StudentService.createStudent(..))",
+//    @AfterThrowing(
+//            value = "execution(* com.aopDemo.service.StudentService.createStudent(..))",
 //            throwing = "exception"
 //            )
 //    public void logAfterThrowingMethod(Throwable exception){
@@ -45,8 +51,51 @@ public class LoggingAspect {
 //        System.out.println(exception.getMessage());
 //    }
 
-    @After(value = "execution(* com.aopDemo.service.StudentService.createStudent(..))")
-    public void logAfterMethod(){
-        System.out.println("logAfterMethod called");
+//    It is like the finally block
+//    @After(
+//      value = "execution(* com.aopDemo.service.StudentService.createStudent(..))")
+//    public void logAfterMethod(){
+//        System.out.println("logAfterMethod called");
+//    }
+
+
+
+    @Around(
+            value = "execution(* com.aopDemo.service.StudentService.createStudent(..))")
+    public Student logAroundMethod(ProceedingJoinPoint joinPoint) throws Throwable {
+        System.out.println("Starting :"+ joinPoint.getSignature().getName());
+
+        try {
+            Student student = (Student) joinPoint.proceed();
+            System.out.println("Execution Successful");
+            return student;
+        }catch (Exception e){
+            System.out.println("Execution Failed");
+
+            throw e;
+        }finally {
+            System.out.println("Execution Completed");
+        }
+
+    }
+
+    @Around(value = "execution(* com.aopDemo.service.StudentService.dummyMethod(..))")
+    public Object logAroundDummyMethod(ProceedingJoinPoint joinPoint) throws Throwable {
+//        Object[] arr = joinPoint.getArgs();
+
+//        String originalString = (String) arr[0];
+//
+//        String modifiedString = originalString.toUpperCase();
+//
+//        Object[] modifiedArr = {modifiedString};
+//
+//        String returnType = (String) joinPoint.proceed(modifiedArr);
+//        returnType += " : String Intercepted";
+//        return returnType;
+
+        String return1 = (String) joinPoint.proceed();
+        System.out.println("Again calling dummyMethod");
+        String return2 = (String) joinPoint.proceed();
+        return return2;
     }
 }

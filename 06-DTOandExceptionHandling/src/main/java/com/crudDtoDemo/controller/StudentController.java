@@ -1,7 +1,7 @@
 package com.crudDtoDemo.controller;
 
 import com.crudDtoDemo.dto.*;
-import com.strikes.crudDtoDemo.dto.*;
+import com.crudDtoDemo.dto.*;
 import com.crudDtoDemo.service.StudentService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
