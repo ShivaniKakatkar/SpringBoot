@@ -1,12 +1,14 @@
 package com.aopDemo.service;
 
+import com.aopDemo.dto.Student;
 import org.springframework.stereotype.Service;
 
 @Service
 public class StudentService {
 
-    public String createStudent(){
+    public Student createStudent(Student student){
         System.out.println("Student Saved");
-        return "Student Saved";
+//        throw new RuntimeException("Some error happened");
+        return student;
     }
 }
