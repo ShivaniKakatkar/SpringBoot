@@ -13,6 +13,11 @@ import java.io.StringReader;
 @Aspect
 public class LoggingAspect {
 
+    @Before("com.aopDemo.aspect.ApplicationPointcuts.publicServiceMethod()")
+    public void logBeforeMethod(){
+        System.out.println("Method Intercepted");
+    }
+
 //    @Before(
 //         value = "execution(" +
 //            "String com.aopDemo.service.StudentService.createStudent())")
@@ -60,27 +65,27 @@ public class LoggingAspect {
 
 
 
-    @Around(
-            value = "execution(* com.aopDemo.service.StudentService.createStudent(..))")
-    public Student logAroundMethod(ProceedingJoinPoint joinPoint) throws Throwable {
-        System.out.println("Starting :"+ joinPoint.getSignature().getName());
+//    @Around(
+//            value = "execution(* com.aopDemo.service.StudentService.createStudent(..))")
+//    public Student logAroundMethod(ProceedingJoinPoint joinPoint) throws Throwable {
+//        System.out.println("Starting :"+ joinPoint.getSignature().getName());
+//
+//        try {
+//            Student student = (Student) joinPoint.proceed();
+//            System.out.println("Execution Successful");
+//            return student;
+//        }catch (Exception e){
+//            System.out.println("Execution Failed");
+//
+//            throw e;
+//        }finally {
+//            System.out.println("Execution Completed");
+//        }
+//
+//    }
 
-        try {
-            Student student = (Student) joinPoint.proceed();
-            System.out.println("Execution Successful");
-            return student;
-        }catch (Exception e){
-            System.out.println("Execution Failed");
-
-            throw e;
-        }finally {
-            System.out.println("Execution Completed");
-        }
-
-    }
-
-    @Around(value = "execution(* com.aopDemo.service.StudentService.dummyMethod(..))")
-    public Object logAroundDummyMethod(ProceedingJoinPoint joinPoint) throws Throwable {
+//    @Around(value = "execution(* com.aopDemo.service.StudentService.dummyMethod(..))")
+//    public Object logAroundDummyMethod(ProceedingJoinPoint joinPoint) throws Throwable {
 //        Object[] arr = joinPoint.getArgs();
 
 //        String originalString = (String) arr[0];
@@ -93,9 +98,9 @@ public class LoggingAspect {
 //        returnType += " : String Intercepted";
 //        return returnType;
 
-        String return1 = (String) joinPoint.proceed();
-        System.out.println("Again calling dummyMethod");
-        String return2 = (String) joinPoint.proceed();
-        return return2;
-    }
+//        String return1 = (String) joinPoint.proceed();
+//        System.out.println("Again calling dummyMethod");
+//        String return2 = (String) joinPoint.proceed();
+//        return return2;
+//    }
 }
