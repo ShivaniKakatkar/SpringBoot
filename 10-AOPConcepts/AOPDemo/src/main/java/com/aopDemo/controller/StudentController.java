@@ -2,7 +2,6 @@ package com.aopDemo.controller;
 
 import com.aopDemo.dto.Student;
 import com.aopDemo.service.StudentService;
-import org.springframework.http.RequestEntity;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -12,7 +11,6 @@ public class StudentController {
 
     private StudentService studentService;
     public StudentController(StudentService studentService){
-
         this.studentService = studentService;
     }
     @PostMapping
