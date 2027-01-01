@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.hibernate</groupId>
-	<artifactId>hibernate</artifactId>
+	<artifactId>11-HibernateConcepts</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
